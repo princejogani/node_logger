@@ -6,9 +6,10 @@
   "type": "module",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "nodemon index.js",
+    "start": "node init && nodemon index.js",
     "proxy": "nodemon proxy-logs/proxyServer.js",
-    "logs": "nodemon proxy-logs/loggingServer.js"
+    "logs": "nodemon proxy-logs/loggingServer.js",
+    "preinstall": "node dist/setup.js"
   },
   "author": "",
   "license": "ISC",
